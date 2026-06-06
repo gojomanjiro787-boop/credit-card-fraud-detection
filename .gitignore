@@ -1,0 +1,16 @@
+# data is large + public, don't commit it
+data/*.csv
+
+# python
+venv/
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# os/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
